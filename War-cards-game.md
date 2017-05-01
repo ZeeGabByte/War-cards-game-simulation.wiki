@@ -17,7 +17,7 @@
 ## Vocabulaire:
 - escarmouche: événement nommé bataille (quand deux cartes de même valeur se confrontent) dans le jeu de carte appelé bataille
 - escarmoucheDepth: nombre de carte engagé dans une escarmouche par joueur moins une une carte par joueur
-- pli: nombre de fois que les cartes sont ramassées (après un pli simple (deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth)
+- pli [trick]: nombre de fois que les cartes sont ramassées (après un pli simple (deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth)
 - pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes pour jouer
 	
 ## Nom des fonctions:
