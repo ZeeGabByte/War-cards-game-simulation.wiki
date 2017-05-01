@@ -2,37 +2,37 @@ Welcome to the War-cards-game-simulation wiki!
 [coming soon]
 
 Liste des versions possible:
-	-pat (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, il y a égalité)
-	-tirage (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, le joueur qui a
+	* -pat (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, il y a égalité)
+	* -tirage (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, le joueur qui a
 	le moins de cartes tire une carte chez l'autre)
 
 	Reprise des cartes :
-	-p (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...)
-	-v (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...)
-	-alea (les cartes dans un ordre aleatoire)
-	-paquet (on reprend les cartes posé dans un pli par un joeur puis celle posé par l'autre ; 
+	* -p (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...)
+	* -v (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...)
+	* -alea (les cartes dans un ordre aleatoire)
+	* -paquet (on reprend les cartes posé dans un pli par un joeur puis celle posé par l'autre ; 
 	combinable avec les versions précédentes)
 	
 Vocabulaire:
-	-escarmouche : événement nommé bataille (quand deux cartes de même valeur se confrontent) 
+	* -escarmouche : événement nommé bataille (quand deux cartes de même valeur se confrontent) 
 	dans le jeu de carte appelé bataille
-	-escarmoucheDepth : nombre de carte engagé dans une escarmouche par joueur
+	* -escarmoucheDepth : nombre de carte engagé dans une escarmouche par joueur
 	moins une une carte par joueur
-	-pli: nombre de fois que les cartes sont ramassées (après un pli simple 
+	* -pli: nombre de fois que les cartes sont ramassées (après un pli simple 
 	(deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth)
-	-pat: quand une escarmouche survient et que l'un des joeurs ou les deux n'a plus assez de cartes
+	* -pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes
 	pour jouer
 	
 Nom des fonctions:
-	-escarmouche: simule une escarmouche
-	-distribute: distribue les cartes au début du jeu
-	-redistribute: remet les cartes jouées lors d'une escarouche dans le jeu du vainqueur
-	-...
+	* -escarmouche: simule une escarmouche
+	* -distribute: distribue les cartes au début du jeu
+	* -redistribute: remet les cartes jouées lors d'une escarmouche dans le jeu du vainqueur
+	* -...
 
 
 Données collecté:
-	-nombre de plis
-	-vainqueur
-	-jeu de base
-	[-nombre d'escarmouche]
-	[-profondeur des batailles]
+	* -nombre de plis
+	* -vainqueur
+	* -jeu de base
+	* -[nombre d'escarmouche]
+	* -[profondeur des batailles]
