@@ -33,3 +33,6 @@
 - jeu de base
 - [nombre d'escarmouche]
 - [profondeur des batailles]
+
+## Pourcentage de bataille en fonction du nombre de plis (pat_p):
+![](https://cdn.discordapp.com/attachments/249899549538254848/303115716545085440/figure_5.png)
