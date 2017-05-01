@@ -19,12 +19,14 @@
 - escarmoucheDepth: nombre de carte engagé dans une escarmouche par joueur moins une une carte par joueur
 - pli [trick]: nombre de fois que les cartes sont ramassées (après un pli simple (deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth)
 - pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes pour jouer
+- escarmouche à sec: l'un des deux joueur ou les deux n'ont plus assez de cartes pour jouer l'escarmouche
+- escarmouche ultime: les deux joueurs n'ont plus assez de cartes pour jouer l'escarmouche
 	
 ## Nom des fonctions:
 - escarmouche: simule une escarmouche
 - distribute: distribue les cartes au début du jeu
 - redistribute: remet les cartes jouées lors d'une escarmouche dans le jeu du vainqueur
-- ...
+- tirage: permet de tirer une carte depuis le jeu qui gagne vers celui qui perd quand un escarmouche à sec arrive
 
 
 ## Données collecté:
