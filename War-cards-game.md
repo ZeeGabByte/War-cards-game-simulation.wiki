@@ -46,8 +46,7 @@
 - Nb_pli est la variable aléatoire égale au nombre de plis
 
 ## Bibloigraphie:
-- "La bataille enfin analysée", Jean-Paul Delahaye & Philippe Mathieu, Pour la science, septembre 1995, pp. 100-103
-- http://www.lifl.fr/~jdelahay/pls/1995/030.pdf
+- ["La bataille enfin analysée", Jean-Paul Delahaye & Philippe Mathieu, Pour la science, septembre 1995, pp. 100-103](http://www.lifl.fr/~jdelahay/pls/1995/030.pdf)
 
 ## Pourcentage de bataille en fonction du nombre de plis (pat_p) (ou loi de probabilité de la variable aléatoire Nb_pli):
 ![](https://cdn.discordapp.com/attachments/249899549538254848/303115716545085440/figure_5.png)
