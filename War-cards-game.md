@@ -46,6 +46,7 @@
 - Nb_pli est la variable aléatoire égale au nombre de plis
 
 ## Bibloigraphie:
+- 
 - http://www.lifl.fr/~jdelahay/pls/1995/030.pdf
 
 ## Pourcentage de bataille en fonction du nombre de plis (pat_p) (ou loi de probabilité de la variable aléatoire Nb_pli):
