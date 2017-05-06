@@ -43,9 +43,10 @@
 - ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision)
 - au début du jeu chaque joueur a 2n cartes
 - Soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2
+- Nb_pli est la variable aléatoire égale au nombre de plis
 
 ## Bibloigraphie:
 - http://www.lifl.fr/~jdelahay/pls/1995/030.pdf
 
-## Pourcentage de bataille en fonction du nombre de plis (pat_p):
+## Pourcentage de bataille en fonction du nombre de plis (pat_p) (ou loi de probabilité de la variable aléatoire Nb_pli):
 ![](https://cdn.discordapp.com/attachments/249899549538254848/303115716545085440/figure_5.png)
