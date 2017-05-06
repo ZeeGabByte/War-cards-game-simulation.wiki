@@ -37,5 +37,14 @@
 - [nombre d'escarmouche]
 - [profondeur des batailles]
 
+## Divers:
+- soit n le nombre de cartes différentes, on a 4n le nombre de cartes, le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}
+- ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision)
+- au début du jeu chaque joueur a 2n cartes
+- Soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2
+
+## Bibloigraphie:
+- http://www.lifl.fr/~jdelahay/pls/1995/030.pdf
+
 ## Pourcentage de bataille en fonction du nombre de plis (pat_p):
 ![](https://cdn.discordapp.com/attachments/249899549538254848/303115716545085440/figure_5.png)
