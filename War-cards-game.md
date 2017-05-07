@@ -45,7 +45,7 @@
 - Soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2
 - Nb_pli est la variable aléatoire égale au nombre de plis
 
-## Bibloigraphie:
+## Bibliographie:
 - ["La bataille enfin analysée", Jean-Paul Delahaye & Philippe Mathieu, Pour la science, septembre 1995, pp. 100-103](http://www.lifl.fr/~jdelahay/pls/1995/030.pdf)
 
 ## Pourcentage de bataille en fonction du nombre de plis (pat_p) (ou loi de probabilité de la variable aléatoire Nb_pli):
