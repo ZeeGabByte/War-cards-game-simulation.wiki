@@ -5,32 +5,32 @@
 [coming soon]
 
 ## Liste des versions possible:
-- pat (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, il y a égalité)
-- tirage (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, le joueur qui a le moins de cartes tire une carte chez l'autre)
+- pat (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, il y a égalité).
+- tirage (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, le joueur qui a le moins de cartes tire une carte chez l'autre).
 
 ## Reprise des cartes:
-- p (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...)
-- v (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...)
-- alea (les cartes dans un ordre aleatoire)
-- paquet (on reprend les cartes posé dans un pli par un joeur puis celle posé par l'autre ; combinable avec les versions précédentes)
+- p (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...).
+- v (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...).
+- alea (les cartes dans un ordre aleatoire).
+- paquet (on reprend les cartes posé dans un pli par un joeur puis celle posé par l'autre ; combinable avec les versions précédentes).
 	
 ## Vocabulaire:
-- escarmouche: événement nommé bataille (quand deux cartes de même valeur se confrontent) dans le jeu de carte appelé bataille
-- escarmoucheDepth: nombre de carte engagé dans une escarmouche par joueur moins une une carte par joueur
-- pli [trick]: nombre de fois que les cartes sont ramassées (après un pli simple (deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth)
-- pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes pour jouer
-- escarmouche à sec: l'un des deux joueur ou les deux n'ont plus assez de cartes pour jouer l'escarmouche
-- escarmouche ultime: les deux joueurs n'ont plus assez de cartes pour jouer l'escarmouche
-- bataille ultime: lorsque la partie est constitué d'une unique bataille ultime
+- escarmouche: événement nommé bataille (quand deux cartes de même valeur se confrontent) dans le jeu de carte appelé bataille.
+- escarmoucheDepth: nombre de carte engagé dans une escarmouche par joueur moins une une carte par joueur.
+- pli ou trick: nombre de fois que les cartes sont ramassées (après un pli simple (deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth). Trick est toujours utilisé au singulier sauf pour les prints.
+- pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes pour jouer.
+- escarmouche à sec: l'un des deux joueur ou les deux n'ont plus assez de cartes pour jouer l'escarmouche.
+- escarmouche ultime: les deux joueurs n'ont plus assez de cartes pour jouer l'escarmouche.
+- bataille ultime: lorsque la partie est constitué d'une unique bataille ultime.
 	
 ## Nom des fonctions:
-- escarmouche: simule une escarmouche
-- distribute: distribue les cartes au début du jeu
-- redistribute: remet les cartes jouées lors d'une escarmouche dans le jeu du vainqueur
-- tirage: permet de tirer une carte depuis le jeu qui gagne vers celui qui perd quand un escarmouche à sec arrive
+- escarmouche: simule une escarmouche.
+- distribute: distribue les cartes au début du jeu.
+- redistribute: remet les cartes jouées lors d'une escarmouche dans le jeu du vainqueur.
+- tirage: permet de tirer une carte depuis le jeu qui gagne vers celui qui perd quand un escarmouche à sec arrive.
 
 
-## Données collecté:
+## Données collectées:
 - nombre de plis
 - vainqueur
 - jeu de base
@@ -38,12 +38,12 @@
 - [profondeur des batailles]
 
 ## Divers:
-- soit n le nombre de cartes différentes, on a 4n cartes
-- le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}
-- ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision)
-- au début du jeu chaque joueur a 2n cartes
-- Soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2
-- Nb_pli est la variable aléatoire égale au nombre de plis
+- soit n le nombre de cartes différentes, on a 4n cartes.
+- le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}.
+- ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision).
+- au début du jeu chaque joueur a 2n cartes.
+- Soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2.
+- Nb_pli est la variable aléatoire égale au nombre de plis.
 
 ## Bibliographie:
 - ["La bataille enfin analysée", Jean-Paul Delahaye & Philippe Mathieu, Pour la science, septembre 1995, pp. 100-103](http://www.lifl.fr/~jdelahay/pls/1995/030.pdf)
