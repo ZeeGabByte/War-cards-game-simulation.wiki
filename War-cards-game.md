@@ -4,7 +4,7 @@
 ## Legend:
 [coming soon]
 
-## Liste des versions possible:
+## Liste des versions possibles:
 - pat (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, il y a égalité).
 - tirage (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, le joueur qui a le moins de cartes tire une carte chez l'autre).
 
