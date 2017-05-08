@@ -18,6 +18,7 @@
 - escarmouche: événement nommé bataille (quand deux cartes de même valeur se confrontent) dans le jeu de carte appelé bataille.
 - escarmoucheDepth: nombre de carte engagé dans une escarmouche par joueur moins une une carte par joueur.
 - pli ou trick: nombre de fois que les cartes sont ramassées (après un pli simple (deux cartes de valeurs différentes) ou après une escarmouche quelque soit l'escarmoucheDepth). Trick est toujours utilisé au singulier sauf pour les prints.
+- deck: paquet de cartes. ex: jeux de départ du joueur 1, cartes utilisées pour la distribution, ...
 - pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes pour jouer.
 - escarmouche à sec: l'un des deux joueur ou les deux n'ont plus assez de cartes pour jouer l'escarmouche.
 - escarmouche ultime: les deux joueurs n'ont plus assez de cartes pour jouer l'escarmouche.
