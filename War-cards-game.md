@@ -50,7 +50,7 @@
 - le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}.
 - ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision).
 - au début du jeu chaque joueur a 2n cartes.
-- soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2.
+- soit la suite (Un) defini pour n ∈ N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2.
 - nb_pli est la variable aléatoire égale au nombre de plis.
 
 ## Bibliographie:
