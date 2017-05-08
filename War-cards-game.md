@@ -42,8 +42,8 @@
 - le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}.
 - ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision).
 - au début du jeu chaque joueur a 2n cartes.
-- Soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2.
-- Nb_pli est la variable aléatoire égale au nombre de plis.
+- soit la suite (Un) defini pour n € N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2.
+- nb_pli est la variable aléatoire égale au nombre de plis.
 
 ## Bibliographie:
 - ["La bataille enfin analysée", Jean-Paul Delahaye & Philippe Mathieu, Pour la science, septembre 1995, pp. 100-103](http://www.lifl.fr/~jdelahay/pls/1995/030.pdf)
