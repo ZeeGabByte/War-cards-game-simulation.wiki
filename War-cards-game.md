@@ -38,6 +38,9 @@
 - [nombre d'escarmouche]
 - [profondeur des batailles]
 
+## Cython:
+- To use cython (test.py) you need to compile CythonTest.py.
+
 ## Divers:
 - soit n le nombre de cartes différentes, on a 4n cartes.
 - le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}.
