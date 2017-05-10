@@ -9,10 +9,18 @@
 - assurez-vous de vérifier le chemin de tous les fichiers et les changer si nécessaire.
 
 ## [Règles]
+- Le jeu s'effectue au tour par tour. Chaque joueur a devant lui son paquet de carte face caché, il ne peut ni regarder ses cartes ni modifier leur disposition dans le paquet.
+### Déroulement d'un pli:
+- chaque joueur retourne sa première carte
+- le joueur dont la carte est de plus forte valeur gagne le pli et récupère les deux cartes
+- si les cartes sont de même valeurs alors il y a une escarmouche.
+- Déroulement d'une escarmouche: les joueurs posent n cartes face caché (classiquement n=1 ou plus rarement n=0) puis un pli classique est rejoué
+- Fin du jeu: Le jeu s'arrête quand un des joueur n'a plus de cartes. Ce joueur à alors perdu. Si un joueur n'a plus assez de cartes pour finir une escarmouche engagé alors il y a plusieurs possibilités. Il peut être déclaré perdant (pat_victorieux). Il peut y avoir égalité (pat). Ou, le joueur n'ayant plus de carte va tirer des cartes pour finir l'escarmouche dans le jeu de son adversaire. Enfin, si les deux joueur n'ont plus de cartes en même temps, alors c'est une escarmouche ultime. 
 
 ## Liste des versions possibles:
-- pat (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, il y a égalité).
-- tirage (lorsqu'une bataille arrive et qu'un joueur n'a plus de cartes, le joueur qui a le moins de cartes tire une carte chez l'autre).
+- pat (lorsqu'une escarmouche arrive et qu'un joueur n'a plus de cartes, il y a égalité).
+- pat_victorieux (lorsqu'une escarmouche arrive et qu'un joueur n'a plus de cartes, il a perdu)
+- tirage (lorsqu'une escarmouche arrive et qu'un joueur n'a plus de cartes, le joueur qui a le moins de cartes tire une carte chez l'autre).
 
 ## Reprise des cartes:
 - p (une carte du perdant, une carte du vainqueur, une carte du perdant, une carte du vainqueur...).
