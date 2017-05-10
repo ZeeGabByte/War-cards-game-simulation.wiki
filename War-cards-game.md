@@ -8,14 +8,14 @@
 - make sure to check all the files's path and change them if needed.
 - assurez-vous de vérifier le chemin de tous les fichiers et les changer si nécessaire.
 
-## [Règles]
+## Règles:
 - Le jeu s'effectue au tour par tour. Chaque joueur a devant lui son paquet de carte face cachée, il ne peut ni regarder ses cartes ni modifier leur ordre dans le paquet.
 ### Déroulement d'un pli:
 - chaque joueur retourne sa première carte
 - le joueur dont la carte est de plus forte valeur gagne le pli et récupère les deux cartes
 - si les cartes sont de même valeurs alors il y a une escarmouche.
-- Déroulement d'une escarmouche: les joueurs posent n cartes face cachée(s) (classiquement n=1 ou plus rarement n=0) puis un pli classique est rejoué
-- Fin du jeu: Le jeu s'arrête quand un des joueur n'a plus de cartes. Ce joueur à alors perdu. Si un joueur n'a plus assez de cartes pour finir une escarmouche engagée alors il y a plusieurs possibilités. Il peut être déclaré perdant (pat_victorieux). Il peut y avoir égalité (pat). Ou, le joueur n'ayant plus de cartes va tirer des cartes pour finir l'escarmouche dans le jeu de son adversaire. Enfin, si les deux joueurs n'ont plus de cartes en même temps, alors c'est une escarmouche ultime. 
+- déroulement d'une escarmouche: les joueurs posent n cartes face cachée(s) (classiquement n=1 ou plus rarement n=0) puis un pli classique est rejoué
+- fin du jeu: Le jeu s'arrête quand un des joueur n'a plus de cartes. Ce joueur à alors perdu. Si un joueur n'a plus assez de cartes pour finir une escarmouche engagée alors il y a plusieurs possibilités. Il peut être déclaré perdant (pat_victorieux). Il peut y avoir égalité (pat). Ou, le joueur n'ayant plus de cartes va tirer des cartes pour finir l'escarmouche dans le jeu de son adversaire. Enfin, si les deux joueurs n'ont plus de cartes en même temps, alors c'est une escarmouche ultime. 
 
 ## Liste des versions possibles:
 - pat (lorsqu'une escarmouche arrive et qu'un joueur n'a plus de cartes, il y a égalité).
@@ -60,7 +60,7 @@
 - le paquet: {0, 0, 0, 0, 1, 1, 1, 1, ..., ..., ..., ..., n-1, n-1, n-1, n-1, n, n, n, n}.
 - ici on joue avec n = 13 soit un jeu de 52 cartes (sauf précision).
 - au début du jeu chaque joueur a 2n cartes.
-- soit la suite (Un) defini pour n ∈ N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2.
+- soit la suite (Un) defini pour n ∈ N associant a n le nombre de jeux de départs possible, on a U(n) = (2n)!/(2^n) + [(4n)!/(4!)n - (2n)!/(2^n)]/2 = [(4n)!/((4!)^n) + (2n)!/2^n]/2
 - nb_pli est la variable aléatoire égale au nombre de plis.
 
 ## Bibliographie:
