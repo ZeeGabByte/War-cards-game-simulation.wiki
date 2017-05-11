@@ -53,7 +53,8 @@
 - [profondeur des batailles]
 
 ## Cython:
-- To use cython (test.py) you need to compile CythonTest.py.
+- to use cython (Main_MultiProcess_Cython.py) you need to compile CythonModule.py (with the setup.py file)
+- to use cython with one thread: set the number of threads to 1 when running the program
 
 ## Divers:
 - soit n le nombre de cartes différentes, on a 4n cartes.
