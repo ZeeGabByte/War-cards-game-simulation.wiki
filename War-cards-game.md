@@ -68,4 +68,5 @@
 - ["La bataille enfin analysée", Jean-Paul Delahaye & Philippe Mathieu, Pour la science, septembre 1995, pp. 100-103](http://www.lifl.fr/~jdelahay/pls/1995/030.pdf)
 
 ## Pourcentage de bataille en fonction du nombre de plis (pat_p) (ou loi de probabilité de la variable aléatoire Nb_pli):
-![](https://cdn.discordapp.com/attachments/249899549538254848/303115716545085440/figure_5.png)
+![](https://cdn.discordapp.com/attachments/221930874952744960/312821852072312844/figure_1.png)
+![](https://cdn.discordapp.com/attachments/221930874952744960/312821856883441666/figure_1-1.png)
