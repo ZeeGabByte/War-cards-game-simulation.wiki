@@ -36,7 +36,7 @@
 - pat: quand une escarmouche survient et que l'un des joueurs ou les deux n'a plus assez de cartes pour jouer.
 - escarmouche à sec: l'un des deux joueur ou les deux n'ont plus assez de cartes pour jouer l'escarmouche.
 - escarmouche ultime: les deux joueurs n'ont plus assez de cartes pour jouer l'escarmouche.
-- bataille ultime: lorsque la partie est constitué d'une unique bataille ultime.
+- bataille ultime: lorsque la partie est constitué d'une unique escarmouche ultime.
 	
 ## Nom des fonctions:
 - escarmouche: simule une escarmouche.
